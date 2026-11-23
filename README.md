@@ -10,7 +10,7 @@ Projet de formation SQL avec PostgreSQL 18.
 
 ## Resultats cles
 - CA total : 827 771.64 pour 100 ventes
-- Meilleur produit : 【entity-Nike¦canonical_name=Nike】 Air Max - 128 153.30 (15,5% du CA)
+- Meilleur produit : Nike Air Max - 128 153.30 (15,5% du CA)
 - Meilleure vendeuse : Kirsten Edwards - 93 987.81 avec 3 ventes
 - Meilleure annee : 2022 - 279 516.74
 - Meilleur mois : Mars - 118 085.25
